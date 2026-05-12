@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集</title>
+    <meta
+        name="description"
+        content="个人作品集网站，包含个人介绍、项目案例、工业设计、产品搜索与联系方式。"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+    <link
+        href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-noise" aria-hidden="true"></div>
+    <div class="page-orb page-orb-a" aria-hidden="true"></div>
+    <div class="page-orb page-orb-b" aria-hidden="true"></div>
+
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brandmark" href="#intro">
+                <img id="logoImage" alt="个人 Logo 占位图">
+            </a>
+            <nav class="site-nav" aria-label="主导航">
+                <a href="#intro">个人介绍</a>
+                <a href="#projects">项目案例</a>
+                <a href="#industrial">工业设计</a>
+                <a href="#product-search">产品搜索</a>
+                <a href="#contact">联系方式</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="intro" class="section hero-section">
+                <div class="hero-copy reveal">
+                    <div class="eyebrow-pill">
+                        <span class="eyebrow-dot"></span>
+                        <span>Creative Portfolio</span>
+                    </div>
+                    <h1>
+                        以交互、影像与工业设计，
+                        组织更完整的视觉表达与项目呈现。
+                    </h1>
+                    <p class="hero-summary">
+                        个人介绍区改成了更克制的标题比例，不再使用过大的主标题；同时让人物照片左侧加入渐变过渡，
+                        让照片和文字像一个完整画面，而不是两个分开的模块。
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="primary-action" href="#projects">查看项目案例</a>
+                        <a class="secondary-action" href="#contact">联系我</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <article class="metric-card">
+                            <span class="metric-label">内容范围</span>
+                            <strong>5 大板块</strong>
+                            <p>完整覆盖个人介绍、案例、工业设计、产品资料与联系方式。</p>
+                        </article>
+                        <article class="metric-card">
+                            <span class="metric-label">视觉方向</span>
+                            <strong>Dark + Glass</strong>
+                            <p>深色沉浸背景配合半透明描边与高光色块，增强科技与提案感。</p>
+                        </article>
+                        <article class="metric-card">
+                            <span class="metric-label">适配能力</span>
+                            <strong>Desktop / Mobile</strong>
+                            <p>版式与产品图网格已对桌面和移动端做过响应式安排。</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="hero-media reveal">
+                    <div class="portrait-stage">
+                        <div class="portrait-chip">Personal Profile</div>
+                        <img id="portraitImage" alt="人物照片占位图">
+                        <div class="floating-note floating-note-top">
+                            <span>Visual Focus</span>
+                            <strong>Brand / Space / Product / 3D</strong>
+                        </div>
+                        <div class="floating-note floating-note-bottom">
+                            <span>Suitable For</span>
+                            <strong>作品集展示 / 商务提案 / 个人官网</strong>
+                        </div>
+                    </div>
+                    <div class="hero-caption">
+                        <span>人物照片展示区</span>
+                        <span>后续可直接替换为你的正式形象照</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section section-panel">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">SELECTED WORKS</p>
+                        <h2>项目案例</h2>
+                    </div>
+                    <p>
+                        采用参考图那种两列大图优先的排版，图片展示区更大，文字信息压缩到底部，并预留图片与视频链接入口，方便后期继续扩展。
+                    </p>
+                </div>
+                <div id="projectGrid" class="project-grid"></div>
+            </section>
+
+            <section id="industrial" class="section">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">INDUSTRIAL DESIGN</p>
+                        <h2>工业设计</h2>
+                    </div>
+                    <p>
+                        同样改成大展示图优先的版式，适合后期放产品外观、建模、细节大图，以及过程视频或演示链接。
+                    </p>
+                </div>
+                <div class="industrial-frame reveal">
+                    <div class="industrial-lead">
+                        <span class="section-badge">Design Gallery</span>
+                        <h3>把外观、建模和细节过程做成更清晰的作品编排。</h3>
+                        <p>
+                            这一块保留更大的媒体展示区，底部只放必要标题、分类与链接位，后续替换真实图片或视频会更方便。
+                        </p>
+                    </div>
+                    <div id="industrialGallery" class="industrial-grid"></div>
+                </div>
+            </section>
+
+            <section id="product-search" class="section section-light">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">PRODUCT LIBRARY</p>
+                        <h2>产品搜索</h2>
+                    </div>
+                    <p>
+                        预置约五十张较大的产品图片卡片，并在每个图片下方保留网盘下载链接位。搜索与分类筛选保留，便于后续快速扩容。
+                    </p>
+                </div>
+
+                <div class="product-toolbar reveal">
+                    <label class="search-field" for="productSearchInput">
+                        <span>搜索产品</span>
+                        <input
+                            id="productSearchInput"
+                            type="search"
+                            placeholder="输入关键词，例如：音箱、投影、风扇"
+                            autocomplete="off"
+                        >
+                    </label>
+                    <div id="productFilterChips" class="filter-chips" aria-label="分类筛选"></div>
+                </div>
+
+                <div class="product-meta reveal">
+                    <span id="productCount"></span>
+                    <span>每个下载链接目前都是可替换占位位点。</span>
+                </div>
+
+                <div id="productGrid" class="product-grid"></div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="contact-banner reveal">
+                    <div class="contact-intro">
+                        <p class="eyebrow">CONTACT</p>
+                        <h2>让项目合作、作品交流和商务沟通都更直接。</h2>
+                        <p>
+                            这里保留了 B 站二维码、ID、邮箱和其他联系方式。你只要替换真实信息，就能作为正式个人官网使用。
+                        </p>
+                    </div>
+                    <a class="primary-action" href="mailto:hello@yourstudio.com">发送邮件</a>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-copy reveal">
+                        <div class="contact-card">
+                            <span class="contact-label">B站 ID</span>
+                            <strong>你的B站昵称 / UID</strong>
+                            <p>建议替换为正式账号名称，并保持与二维码指向一致。</p>
+                        </div>
+                        <div class="contact-card">
+                            <span class="contact-label">邮箱</span>
+                            <strong>hello@yourstudio.com</strong>
+                            <p>可以替换成工作邮箱、商务合作邮箱或个人联络邮箱。</p>
+                        </div>
+                        <div class="contact-card">
+                            <span class="contact-label">其他联络</span>
+                            <strong>微信 / 电话 / 城市</strong>
+                            <p>如需更完整的商务信息，也可以加入工作时间与合作说明。</p>
+                        </div>
+                    </div>
+
+                    <div class="qr-panel reveal">
+                        <div class="qr-shell">
+                            <img id="qrImage" alt="B站二维码占位图">
+                        </div>
+                        <div class="qr-note">
+                            <strong>B站二维码展示区</strong>
+                            <p>当前为本地占位二维码，你可以直接替换成真实二维码图片。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>本页已为真实素材替换做好结构预留。修改 `script.js` 中的数据即可快速替换图片与链接。</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
